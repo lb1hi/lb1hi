@@ -1,6 +1,6 @@
-<img alt="VFO A, 7.015.000 MHz, CW, with the receiver spectrum." src="karta-vfo.svg" width="360">
+<img alt="VFO A, 7.015.000 MHz, CW, with the receiver spectrum." src="vfo-card.svg" width="360">
 
-<img alt="Most of the repositories below are private for now. They are work in progress and will go public once they are useful to someone besides me." src="opis.svg" width="510">
+<img alt="Most of the repositories below are private for now. They are work in progress and will go public once they are useful to someone besides me." src="intro.svg" width="510">
 
 ### Projects
 
