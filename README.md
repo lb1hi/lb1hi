@@ -20,4 +20,8 @@
 | <sub>**[SmartANF](https://github.com/lb1hi/SmartANF)**</sub> | <sub>Design concept for an automatic notch filter for SSB reception</sub> | <sub>public</sub> |
 | <sub>**[Hermes-Lite 2](https://github.com/lb1hi/Hermes-Lite2)**</sub> | <sub>Fork of the Hermes-Lite 2 HF SDR transceiver project</sub> | <sub>public fork</sub> |
 
+### Contributors
+
+<sub>**[lb1hi](https://github.com/lb1hi)** (Joe, LB1HI) — author and maintainer of every project listed above. No other contributors.</sub>
+
 <sub>Graphics set in Bricolage Grotesque and JetBrains Mono (SIL Open Font License 1.1).</sub>
